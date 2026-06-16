@@ -1,0 +1,26 @@
+# Entorno Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Variables de entorno (contienen credenciales)
+.env
+
+# Archivos generados en runtime
+static/ocs/*.pdf
+
+# Cache de Claude
+.claude/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
